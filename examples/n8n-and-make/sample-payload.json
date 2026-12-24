@@ -1,0 +1,12 @@
+{
+  "event": "monitor.changed",
+  "timestamp": "2026-12-24T14:58:43.712Z",
+  "monitor": "Competitor Enterprise Pricing",
+  "url": "https://example.com/pricing",
+  "region": "us-east",
+  "importance": "high",
+  "summary": "Pro tier dropped from $49/mo to $39/mo (-20%).",
+  "extractedValue": "$39/mo",
+  "diffSnippet": "- Pro Plan: $49/month\n+ Pro Plan: $39/month",
+  "text": "[DeltaChime · HIGH] Competitor Enterprise Pricing: Pro tier dropped from $49/mo to $39/mo (-20%)."
+}
